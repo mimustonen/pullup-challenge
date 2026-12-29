@@ -1,5 +1,5 @@
 const API_URL = 'https://script.google.com/macros/s/AKfycbzy_Tymd20CFLx3IZFElzVhe1tPlAbQqdms_jopYZCEqrXBRxozSMkUYlXNhJfE2iOBvg/exec';
-const TOKEN = 'mimivetoa2027'; // Your secret token
+const TOKEN = 'Orvo666!'; // Your secret token
 
 let todayData = null;
 
