@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    min-height: 100vh;
+}
+
+header {
+    background: #16213e;
+    padding: 16px 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 1.3rem;
+    color: #e94560;
+}
+
+#main-screen {
+    padding: 16px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.loading {
+    text-align: center;
+    padding: 60px 20px;
+    color: #aaa;
+    font-size: 1.1rem;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Rest day */
+.rest-box {
+    text-align: center;
+    background: #16213e;
+    border-radius: 20px;
+    padding: 50px 30px;
+    margin-top: 20px;
+}
+
+.rest-emoji {
+    font-size: 4rem;
+    margin-bottom: 16px;
+}
+
+.rest-box h2 {
+    font-size: 2rem;
+    color: #4CAF50;
+    margin-bottom: 8px;
+}
+
+.rest-box p {
+    color: #aaa;
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+}
+
+/* Date */
+.date-box {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    margin-top: 8px;
+}
+
+/* Target */
+.target-box {
+    text-align: center;
+    background: #16213e;
+    border-radius: 20px;
+    padding: 30px 20px;
+    margin-bottom: 16px;
+}
+
+.target-label {
+    color: #aaa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.target-number {
+    font-size: 5rem;
+    font-weight: 800;
+    color: #e94560;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+/* Progress */
+.progress-section {
+    background: #16213e;
+    border-radius: 20px;
+    padding: 24px 20px;
+    margin-bottom: 16px;
+}
+
+.progress-numbers {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.progress-separator {
+    color: #aaa;
+    margin: 0 8px;
+}
+
+.progress-bar-container {
+    background: #0f3460;
+    border-radius: 10px;
+    height: 20px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #e94560, #ff6b6b);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+    width: 0%;
+}
+
+.progress-bar.completed {
+    background: linear-gradient(90deg, #4CAF50, #81C784);
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa;
+    font-size: 0.85rem;
+}
+
+/* Completed banner */
+.completed-banner {
+    background: #1a3a1a;
+    border: 1px solid #4CAF50;
+    color: #4CAF50;
+    text-align: center;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    font-size: 1rem;
+}
+
+/* Add section */
+.add-section {
+    background: #16213e;
+    border-radius: 20px;
+    padding: 24px 20px;
+    margin-bottom: 16px;
+}
+
+.add-label {
+    color: #aaa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.quick-buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.btn-quick {
+    background: #0f3460;
+    color: #eee;
+    border: none;
+    padding: 16px 8px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-quick:active {
+    background: #e94560;
+}
+
+.custom-add {
+    display: flex;
+    gap: 8px;
+}
+
+.custom-add input {
+    flex: 1;
+    background: #0f3460;
+    border: 1px solid #16213e;
+    color: #eee;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.custom-add input:focus {
+    outline: none;
+    border-color: #e94560;
+}
+
+.btn-custom {
+    background: #e94560;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-custom:active {
+    opacity: 0.8;
+}
+
+/* Streak */
+.streak-box {
+    text-align: center;
+    color: #aaa;
+    font-size: 1rem;
+    padding: 8px;
+}
