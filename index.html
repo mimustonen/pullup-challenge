@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a2e">
+    <title>Leuanveto-haaste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>💪 Leuanveto-haaste</h1>
+        </header>
+
+        <div id="main-screen">
+            <div id="loading" class="loading">Ladataan...</div>
+
+            <div id="rest-day-screen" class="hidden">
+                <div class="rest-box">
+                    <div class="rest-emoji">🎉</div>
+                    <h2>Lepopäivä!</h2>
+                    <p>Nauti ansaitusta levosta.</p>
+                    <div id="rest-streak" class="streak-box"></div>
+                </div>
+            </div>
+
+            <div id="workout-screen" class="hidden">
+                <div class="date-box">
+                    <span id="today-date"></span>
+                </div>
+
+                <div class="target-box">
+                    <div class="target-label">Tavoite tänään</div>
+                    <div id="target-number" class="target-number">0</div>
+                    <div class="target-label">leuanvetoa</div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-numbers">
+                        <span id="done-number">0</span>
+                        <span class="progress-separator">/</span>
+                        <span id="target-number-2">0</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                    <div class="progress-labels">
+                        <span>Tehty</span>
+                        <span id="remaining-number">0 jäljellä</span>
+                    </div>
+                </div>
+
+                <div id="completed-banner" class="completed-banner hidden">
+                    ✅ Päivän tavoite saavutettu!
+                </div>
+
+                <div class="add-section">
+                    <div class="add-label">Lisää toistoja</div>
+                    <div class="quick-buttons">
+                        <button class="btn-quick" onclick="addReps(1)">+1</button>
+                        <button class="btn-quick" onclick="addReps(2)">+2</button>
+                        <button class="btn-quick" onclick="addReps(3)">+3</button>
+                        <button class="btn-quick" onclick="addReps(5)">+5</button>
+                        <button class="btn-quick" onclick="addReps(10)">+10</button>
+                    </div>
+                    <div class="custom-add">
+                        <input type="number" id="custom-reps" min="1" placeholder="Muu määrä">
+                        <button class="btn-custom" onclick="addCustomReps()">Lisää</button>
+                    </div>
+                </div>
+
+                <div id="workout-streak" class="streak-box"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
